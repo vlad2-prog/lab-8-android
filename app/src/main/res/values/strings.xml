@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">Лабораторная работа 8</string>
+
+    <!-- Текст для кнопок -->
+    <string name="close_app">Закрыть приложение</string>
+    <string name="choose_ingredients">Выбрать ингредиенты</string>
+    <string name="choose_theme">Выбрать тему</string>
+
+    <!-- Текст для диалогов -->
+    <string name="exit_app_title">Выход из приложения</string>
+    <string name="exit_app_message">Вы уверены, что хотите закрыть приложение?</string>
+    <string name="choose_ingredients_title">Выберите ингредиенты для пиццы</string>
+    <string name="choose_theme_title">Выбор темы оформления</string>
+
+    <!-- Кнопки -->
+    <string name="ok">OK</string>
+    <string name="cancel">Отмена</string>
+    <string name="done">Готово</string>
+    <string name="apply">Применить</string>
+
+    <!-- Ингредиенты -->
+    <string-array name="ingredients_array">
+        <item>Томаты</item>
+        <item>Курица</item>
+        <item>Шампиньоны</item>
+        <item>Моцарелла</item>
+        <item>Пепперони</item>
+        <item>Оливки</item>
+    </string-array>
+
+    <!-- Темы -->
+    <string-array name="themes_array">
+        <item>Светлая</item>
+        <item>Тёмная</item>
+        <item>Авто</item>
+        <item>Контрастная</item>
+    </string-array>
+</resources>
